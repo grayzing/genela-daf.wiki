@@ -1,0 +1,1 @@
+![The project architecture](https://github.com/grayzing/daf-rpi-datalogger/blob/main/architecture.png?raw=true)
