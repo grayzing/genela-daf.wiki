@@ -6,3 +6,4 @@ Before working on this project, you should be able to answer the following quest
 
 Don't worry, this is not a wild goose chase. The best resources to answer these questions are:
 1. [A Survey of LoRaWAN for IoT: From Technology to Application](https://www.mdpi.com/1424-8220/18/11/3995) for an introduction to LoRa versus LoRaWAN and what scenarios they excel in.
+2. For questions 1 and 4, ChatGPT is a good resource.
