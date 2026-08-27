@@ -1,1 +1,0 @@
-[Home](https://github.com/grayzing/daf-rpi-datalogger/wiki)
