@@ -1,1 +1,1 @@
-The datalogger
+The datalogger is composed of a solar panel controller, a solar battery, the raspberry pi, an SDI-12 to USB converter, and a voltage converter. Godwilling, you will not need to fix or modify it yourself.
